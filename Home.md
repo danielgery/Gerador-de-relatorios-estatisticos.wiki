@@ -1,1 +1,1 @@
-Welcome to the Gerador-de-relatorios-estatisticos wiki!
+![](https://lh5.googleusercontent.com/mXKMwxaCQQtB8p9b5qNwHL8Io3MfKxlIwwShomvoMjgNWSMv87ETijGGoj8j-0tXTgJz7kR5D3-qFw=w1440-h789-rw)
